@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journée en Mémoire des Martyrs de l'Indépendance RDC</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            background: linear-gradient(135deg, #0073e6 0%, #0047a3 100%);
+            color: white;
+            border-radius: 10px 10px 0 0;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .header .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+        
+        .dove {
+            font-size: 2rem;
+            margin: 0 10px;
+        }
+        
+        .content {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+        
+        .invitation {
+            padding: 30px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .invitation p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        
+        .theme {
+            background-color: #f0f8ff;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 5px solid #0073e6;
+            font-style: italic;
+        }
+        
+        .details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        
+        .detail-card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border-top: 4px solid #0073e6;
+        }
+        
+        .detail-card h3 {
+            color: #0073e6;
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+        
+        .program {
+            padding: 30px;
+            background-color: #f8f9fa;
+        }
+        
+        .program h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0047a3;
+        }
+        
+        .activities {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .activity {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .activity:hover {
+            transform: translateY(-5px);
+        }
+        
+        .activity-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .location {
+            padding: 30px;
+            background-color: #eef7ff;
+        }
+        
+        .location h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #0047a3;
+        }
+        
+        .location-details {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #0047a3;
+            color: white;
+            border-radius: 0 0 10px 10px;
+        }
+        
+        .cta {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .free-entrance {
+            background-color: #ffcc00;
+            color: #333;
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .details {
+                grid-template-columns: 1fr;
+            }
+            
+            .activities {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .activities {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="header">
+                <h1><span class="dove">🕊️</span> Journée d'expositions en mémoire des martyrs de l'indépendance de la RDC <span class="dove">🕊️</span></h1>
+                <p class="subtitle">Organisée par la communauté 1H30 POUR L'ÉCOLE</p>
+            </div>
+            
+            <div class="invitation">
+                <p>La communauté <strong>1H30 POUR L'ÉCOLE</strong> vous invite à une journée spéciale en hommage à nos héros de l'indépendance, sous le thème :</p>
+                <div class="theme">
+                    <h2>« À la mémoire de nos martyrs »</h2>
+                </div>
+                <p>Une belle occasion de célébrer nos héros et de partager un moment culturel et éducatif avec la communauté.</p>
+            </div>
+            
+            <div class="details">
+                <div class="detail-card">
+                    <h3>📅 Date</h3>
+                    <p>03 Janvier 2026</p>
+                </div>
+                
+                <div class="detail-card">
+                    <h3>⏰ Heure</h3>
+                    <p>10h – 13h</p>
+                </div>
+                
+                <div class="detail-card">
+                    <h3>📍 Lieu</h3>
+                    <p>Grande salle du Collège LES CARMELITES</p>
+                </div>
+            </div>
+            
+            <div class="location">
+                <h2>Adresse détaillée</h2>
+                <div class="location-details">
+                    <p><strong>Collège LES CARMELITES</strong></p>
+                    <p>Av. Révolution, 36, Q. Herady / Commune de Selembao</p>
+                    <p><em>(Réf. Arrêts Terrasse et Habitat – route By Pass)</em></p>
+                </div>
+            </div>
+            
+            <div class="program">
+                <h2>Au programme :</h2>
+                <div class="activities">
+                    <div class="activity">
+                        <span class="activity-icon">🎨</span>
+                        <h3>Expositions des œuvres d'art</h3>
+                    </div>
+                    
+                    <div class="activity">
+                        <span class="activity-icon">🎭</span>
+                        <h3>Théâtre</h3>
+                    </div>
+                    
+                    <div class="activity">
+                        <span class="activity-icon">🎬</span>
+                        <h3>Ciné École</h3>
+                    </div>
+                    
+                    <div class="activity">
+                        <span class="activity-icon">💬</span>
+                        <h3>Sensibilisation</h3>
+                    </div>
+                    
+                    <div class="activity">
+                        <span class="activity-icon">🎤</span>
+                        <h3>Karaoké</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer">
+                <p class="cta">Entrée libre – Tous sont les bienvenus !</p>
+                <div class="free-entrance">ENTRÉE GRATUITE</div>
+                <p style="margin-top: 20px;">Venez nombreux célébrer la mémoire de nos héros de l'indépendance</p>
+            </div>
+        </div>
+        
+        <div style="text-align: center; padding: 20px; color: #666; font-size: 0.9rem;">
+            <p>Événement organisé par la communauté 1H30 POUR L'ÉCOLE</p>
+            <p>Pour plus d'informations, contactez les organisateurs</p>
+        </div>
+    </div>
+
+    <script>
+        // Effet d'animation simple pour les activités
+        document.addEventListener('DOMContentLoaded', function() {
+            const activities = document.querySelectorAll('.activity');
+            
+            activities.forEach((activity, index) => {
+                // Animation d'apparition en séquence
+                setTimeout(() => {
+                    activity.style.opacity = '0';
+                    activity.style.animation = 'fadeIn 0.5s forwards';
+                }, index * 100);
+            });
+            
+            // Ajout d'une animation CSS
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes fadeIn {
+                    from { opacity: 0; transform: translateY(20px); }
+                    to { opacity: 1; transform: translateY(0); }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>   
